@@ -1,0 +1,7 @@
+.env
+data/
+audio_cache/
+logs/
+__pycache__/
+*.pyc
+.bot.pid
